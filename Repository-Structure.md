@@ -1,6 +1,6 @@
 # Repository Structure
 
-## Java Modules:
+## Java Modules - jars
 
 * core modules
  * icore
@@ -18,7 +18,7 @@
 * compute module
  * icompute
 
-## Resources
+## Resources - jars
 * luts
 * messages
  * errormessages
@@ -27,12 +27,12 @@
 * icons
 * daoxmls
 
-## Webapps
+## Webapps - wars
 * tileviewer
 * imanagewebapp
 * solr
 
-## bundles 
+## bundles - zips
 * acquisition-bundle
  * acquisition client
  * client jar
@@ -52,17 +52,17 @@
   * cache-config
   * worker-config
   
-## deployment
+## deployment - scripts
 * server-deployment
 * client-deployment
 
-## updates
+## updates - scripts
 * server-update
 * client-update
 
-## thirdparty plugins
+## thirdparty plugins - zip
 * imagej-plugin
 * icy-plugin
 
-## compute plugins
+## compute plugins - zip
 * sample-compute
