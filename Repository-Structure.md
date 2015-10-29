@@ -20,9 +20,10 @@
 
 ## Resources
 * luts
-* errormessages
-* notificationmessages
-* historymessages
+* messages
+ * errormessages
+ * notificationmessages
+ * historymessages
 * icons
 * daoxmls
 
@@ -45,11 +46,11 @@
  * worker
  * compute
  * configs
-   * database-setup
-   * solr-config
-   * imanagewebapp-config
-   * cache-config
-   * worker-config
+  * database-setup
+  * solr-config
+  * imanagewebapp-config
+  * cache-config
+  * worker-config
   
 ## deployment
 * server-deployment
