@@ -39,12 +39,18 @@
 ## compute plugins - zip
 * sample-compute
 
+## upload daemon - zip
+* upload daemon
+
+## publisher - zip
+* publisher
+
 ## bundles - zips
 * acquisition-bundle - zip
  * acquisition client
  * client jar
- * upload service
- * publisher/compute-bundle
+ * upload daemon
+ * publisher
  * thirdparty plugins
  * compute plugins
 * server-bundle - zip
@@ -66,6 +72,13 @@ All zips and jars will be committed to the artifacts repository
 ## scripts - These will work-off the artifacts repository
 * deployment
  * server-deployment
+  * create directory structure on filesystem for storage etc and update all configs
+  * create database
+  * install tomcat
+  * deploy wars
+  * start cache
+  * start tomcat
+  * start worker
  * client-deployment
 * updates
  * server-update
