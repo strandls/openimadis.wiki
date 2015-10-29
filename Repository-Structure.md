@@ -32,6 +32,13 @@
 * imanagewebapp
 * solr
 
+## thirdparty plugins - zip
+* imagej-plugin
+* icy-plugin
+
+## compute plugins - zip
+* sample-compute
+
 # Build Targets  (gradle projects)
 
 ## bundles - zips
@@ -40,6 +47,8 @@
  * client jar
  * upload service
  * publisher/compute-bundle
+ * thirdparty plugins
+ * compute plugins
 * server-bundle
  * imanagewebapp
  * solr
@@ -61,10 +70,3 @@
 ## updates - scripts
 * server-update
 * client-update
-
-## thirdparty plugins - zip
-* imagej-plugin
-* icy-plugin
-
-## compute plugins - zip
-* sample-compute
