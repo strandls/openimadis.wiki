@@ -32,6 +32,8 @@
 * imanagewebapp
 * solr
 
+# Build Targets  (gradle projects)
+
 ## bundles - zips
 * acquisition-bundle
  * acquisition client
