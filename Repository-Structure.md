@@ -39,17 +39,15 @@
 ## compute plugins - zip
 * sample-compute
 
-# Build Targets  (gradle projects)
-
 ## bundles - zips
-* acquisition-bundle
+* acquisition-bundle - zip
  * acquisition client
  * client jar
  * upload service
  * publisher/compute-bundle
  * thirdparty plugins
  * compute plugins
-* server-bundle
+* server-bundle - zip
  * imanagewebapp
  * solr
  * tileviewer
@@ -63,10 +61,12 @@
   * cache-config
   * worker-config
   
-## deployment - scripts
-* server-deployment
-* client-deployment
+All zips and jars will be committed to the artifacts repository
 
-## updates - scripts
-* server-update
-* client-update
+## scripts - These will work-off the artifacts repository
+* deployment
+ * server-deployment
+ * client-deployment
+* updates
+ * server-update
+ * client-update
