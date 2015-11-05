@@ -17,8 +17,7 @@
  * iworker
 * compute module
  * icompute
-* cache module
- * icache
+
 
 ## Resources - jars
 * luts
