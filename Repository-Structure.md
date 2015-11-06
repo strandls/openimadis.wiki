@@ -72,15 +72,15 @@ All zips and jars will be committed to the artifacts repository
 
 ## scripts - These will work-off the artifacts repository
 * deployment
- * server-deployment
-  * create directory structure on filesystem for storage etc and update all configs
-  * create database
-  * install tomcat
-  * deploy wars
-  * start cache
-  * start tomcat
-  * start worker
- * client-deployment
+  * server-deployment
+    * create directory structure on filesystem for storage etc and update all configs
+    * create database
+    * install tomcat
+    * deploy wars
+    * start cache
+    * start tomcat
+    * start worker
+   * client-deployment
 * updates
- * server-update
- * client-update
+   * server-update
+   * client-update
