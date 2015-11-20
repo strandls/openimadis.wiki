@@ -8,10 +8,12 @@
    `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.64/bin/apache-tomcat-7.0.64.tar.gz
     tar -xvzf apache-tomcat-7.0.64.tar.gz`
 4. Export JAVA_HOME in System Environment. <br>
-   export JAVA_HOME=JAVA_HOME_PATH
-5. Create following directories somewhere on the server machine and update the corresponding locations in context.xml: log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage.
+   `export JAVA_HOME=JAVA_HOME_PATH`
+5. Create following directories somewhere on the server machine and update the corresponding locations in context.xml.
+`log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
 6. Move solr in the bundle to tomcat/webapps.
-7. Update Database related properties in context.xml -- verify database url, database driver, database username and password.
+7. Update Database related properties in context.xml.
+` verify database url, database driver, database username and password`
 8. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 9. Start cache.
 10. Start tomcat.
