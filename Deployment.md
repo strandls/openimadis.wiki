@@ -1,21 +1,21 @@
 iManage Deployment package can be downloaded from [here](https://github.com/strandls/imaging). This bundle contains the following.
 
-* WebApps
- * iManage
- * solr
- * tileviewer
-* Server-Apps
- * cache-deploy
- * worker-deploy
- * schema for solr
-* Desktop Bundle
- * Upload Client
- * Upload Service
- * Client API
-  * jar
-  * javadocs
-  * code-examples
-  * compute-publisher-example
+1. WebApps
+  1. iManage
+  1. solr
+  1. tileviewer
+1. Server-Apps
+  1. cache-deploy
+  1. worker-deploy
+  1. schema for solr
+1. Desktop Bundle
+  1. Upload Client
+  1. Upload Service
+  1. Client API
+    1. jar
+    1. javadocs
+    1. code-examples
+    1. compute-publisher-example
 
  Here are the detailed instructions to deploy this.
 
