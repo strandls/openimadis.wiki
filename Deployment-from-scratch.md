@@ -14,7 +14,10 @@
 6. Move solr in the bundle to tomcat/webapps.
 7. Update Database related properties in context.xml.
 ` verify database url, database driver, database username and password`
+8. Update icache.properties for Logging.
 8. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
-9. Start cache.
+9. Start cache.<br>
+   Extract cache-deploy in ServiceApps from the bundle. Run the script ` run-cache.sh`.
 10. Start tomcat.
-11. Start worker.
+11. Start worker.<br>
+    Extract worker-deploy in ServiceApps from the bundle. Run the script ` run-worker.sh`.
