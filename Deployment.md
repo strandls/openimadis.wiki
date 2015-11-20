@@ -2,8 +2,8 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
 
 ## Depoyment Packages:
 
-### Server
-1. WebApps
+### Server Bundle
+1. Server-WebApps
   1. iManage
   1. solr
   1. tileviewer
@@ -12,15 +12,15 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
   1. worker-deploy
   1. schema for solr
 
-### Client
-1. Desktop Bundle
-  1. Upload Client
-  1. Upload Service
-  1. Client API
-    1. jar
-    1. javadocs
-    1. code-examples
-    1. compute-publisher-example
+### Client Bundle
+1. Upload Client
+1. Upload Service
+1. Client API
+  1. fat-jar
+  1. javadocs
+  1. code-examples
+  1. compute-publisher-example
+
 
 ## Deployment Instructions:
 
