@@ -12,4 +12,4 @@
 8. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 9. Start cache.
 10. Start tomcat.
-11. Start worker (run-worker.sh).
+11. Start worker.
