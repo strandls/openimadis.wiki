@@ -1,9 +1,15 @@
-1. Install  [MySql](http://dev.mysql.com/downloads/) <br>
+1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
    sudo apt-get install mysql-server
-2. Create Databases <br>
+2. Create Databases. <br>
    mysql -u root -p < SOURCE_REPO/imaging/iengine/trunk/db/mysql_database_schema.sql
-3. Install Tomcat <br>
+3. Install Tomcat. <br>
    wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.64/bin/apache-tomcat-7.0.64.tar.gz tar -xvzf apache-tomcat-7.0.64.tar.gz
-4. Export JAVA_HOME in System Environment <br>
-   export JAVA_HOME=<JAVA_HOME_PATH>
-5.
+4. Export JAVA_HOME in System Environment. <br>
+   export JAVA_HOME=JAVA_HOME_PATH
+5. Create following directories somewhere on the server machine and update the corresponding locations in context.xml: log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage.
+6. Move solr in the bundle to tomcat/webapps.
+7. Update Database related properties in context.xml -- verify database url, database driver, database username and password.
+8. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
+9. Start cache.
+10. Start tomcat.
+11. Start worker (run-worker.sh).
