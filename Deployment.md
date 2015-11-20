@@ -12,7 +12,7 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
   1. worker-deploy
   1. schema for solr
 
-### Client Bundle
+### Desktop Bundle
 1. Upload Client
 1. Upload Service
 1. Client API
@@ -21,6 +21,7 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
   1. code-examples
   1. compute-publisher-example
 
+> Desktop bundle is only needed for uploading data or writing custom applications. It is available for download from the main server UI page.
 
 ## Deployment Instructions:
 
@@ -41,3 +42,4 @@ Here are the detailed instructions for deployment.
       1. cacheDir - Provide the directory path
 
 ### Desktop
+ 1. 
