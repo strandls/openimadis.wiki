@@ -42,4 +42,7 @@ Here are the detailed instructions for deployment.
       1. cacheDir - Provide the directory path
 
 ### Desktop
- 1. 
+ 1. Unzip the bundle and run acquisition client using the shell-script.
+ 1. Follow these instructions to start the upload service
+ 1. Follow these instructions to write an application using the client API
+ 1. Follow these instructions to publish a local application to the web UI.
