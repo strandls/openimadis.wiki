@@ -43,6 +43,6 @@ Here are the detailed instructions for deployment.
 
 ### Desktop
  1. Unzip the bundle and run acquisition client using the shell-script.
- 1. Follow these instructions to start the upload service
- 1. Follow these instructions to write an application using the client API
- 1. Follow these instructions to publish a local application to the web UI.
+ 1. Follow [these](https://github.com/strandls/imaging/wiki/Upload Service) instructions to start the upload service
+ 1. Follow [these](https://github.com/strandls/imaging/wiki/Using APIs) instructions to write an application using the client API
+ 1. Follow [these](https://github.com/strandls/imaging/wiki/Publish Application) instructions to publish a local application to the web UI.
