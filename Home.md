@@ -1,1 +1,1 @@
-Welcome to the imaging wiki!
+# iManage Imaging
