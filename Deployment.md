@@ -1,5 +1,8 @@
 iManage Deployment package can be downloaded from [here](https://github.com/strandls/imaging). This bundle contains the following.
 
+## Depoyment Packages:
+
+### Server
 1. WebApps
   1. iManage
   1. solr
@@ -8,6 +11,8 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
   1. cache-deploy
   1. worker-deploy
   1. schema for solr
+
+### Client
 1. Desktop Bundle
   1. Upload Client
   1. Upload Service
@@ -17,7 +22,11 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
     1. code-examples
     1. compute-publisher-example
 
- Here are the detailed instructions to deploy this.
+## Deployment Instructions:
+
+Here are the detailed instructions for deployment.
+
+### Server
 
 1. Copy the webapps to tomcat 7. Tomcat 7 can be downloaded from here
 1. Update the following properties files
@@ -31,3 +40,4 @@ iManage Deployment package can be downloaded from [here](https://github.com/stra
       1. clientID - Get using iManage Admin interface
       1. cacheDir - Provide the directory path
 
+### Desktop
