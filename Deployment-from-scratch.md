@@ -14,7 +14,7 @@
   1. Create following directories somewhere on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
 1. Move solr in the bundle to tomcat/webapps. 
   1. Create a directory to store solr_data. 
-  1. Update solr data path in solr/WEB-INF/web.xml.
+  1. Update solr/home path in solr/WEB-INF/web.xml with the created directory
 1. Extract cache-deploy in ServiceApps from the bundle. Update icache.properties for Logging.
 1. Extract worker-deploy in ServiceApps from the bundle. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 1. Start cache.<br>
