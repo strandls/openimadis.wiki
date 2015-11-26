@@ -6,6 +6,22 @@
 1. Install Tomcat. <br>
    `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.64/bin/apache-tomcat-7.0.65.tar.gz` <br>
      `tar -xvzf apache-tomcat-7.0.65.tar.gz`
+    or,
+     `sudo apt-get install tomcat7`
+1. Install Apache
+    `sudo apt-get install apache2`
+1. Enable apache modules
+    `sudo a2enmod  proxy proxy_ajp proxy_http rewrite deflate headers proxy_balancer proxy_connect proxy_html`
+1. Add new virtual host for imanage by copying 000-default.conf to imanage.conf and add the following lines to it
+
+        ProxyPreserveHost On
+        ProxyRequests Off
+        ProxyPass / http://localhost:8080/
+        ProxyPassReverse / http://localhost:8080/
+     
+1. Enable imanage virtual host
+    `sudo a2ensite imanage.conf`
+1. Restart apache server
 1. Export JAVA_HOME in System Environment. <br>
    `export JAVA_HOME=JAVA_HOME_PATH`
 1. Move iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
