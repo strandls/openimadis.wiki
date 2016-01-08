@@ -4,7 +4,7 @@
 1. Create Databases. <br>
    `mysql -u root -p < $server_bundle/ServerApps/db/mysql_database_schema.sql`
 1. Install Tomcat. <br>
-   `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.64/bin/apache-tomcat-7.0.65.tar.gz` <br>
+   `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.65/bin/apache-tomcat-7.0.65.tar.gz` <br>
      `tar -xvzf apache-tomcat-7.0.65.tar.gz`
     or,
      `sudo apt-get install tomcat7`
