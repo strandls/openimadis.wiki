@@ -7,15 +7,29 @@
    `git pull`  
 
 1. [Install Tomcat7](https://tomcat.apache.org/download-70.cgi), if not already installed.
-1. Make sure CATALINA_HOME is set correctly in your Environment
+
+1. Make sure _CATALINA_HOME_ is set correctly in your Environment
 
 1. [Install Gradle](https://docs.gradle.org/current/userguide/installation.html) on the system where you need to build, if not already installed.
 
-1. Make sure jdk7 is installed, and JAVA_HOME is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment](https://docs.gradle.org/current/userguide/build_environment.html).
+1. Make sure jdk7 is installed, and _JAVA_HOME_ is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment](https://docs.gradle.org/current/userguide/build_environment.html).
 
-1. Run shell script buildServerBundle.sh (present in the root directory) to create server bundle.
+1. Download bio-formats jar you wish to use. 
 
-1. After successful execution of the script, ServerBundle is created in REPOSITORY_ROOT/build/distributions
+1. The downloaded bio-formats jar needs to be updated with format readers for iManage. A helper script to updated the 
+bio-formats jar can be found at _REPOSITORY_ROOT/scripts/loci_tools/**updateLociToolsJar.sh**_
+
+1. Run the script with the path of _loci_tools.jar_ (bio-formats jar) as input.
+
+1. This will update the input _loci_tools.jar_ with the format readers for iManage. Kindly make backup of loci_tools.jar if you want to keep the original file for future use.
+
+1. Update the path of _loci_tools.jar_ in dependencies section of _REPOSITORY_ROOT/icore/build.gradle_ with the actual path of the updated _loci_tools.jar_
+
+1. Also, update copyUploadServiceLibs section of _REPOSITORY_ROOT/iclient/build.gradle_ with the actual path of the updated _loci_tools.jar_
+
+1. Run shell script **_buildServerBundle.sh_** (present in the root directory) to create server bundle.
+
+1. After successful execution of the script, ServerBundle is created in _REPOSITORY_ROOT/build/distributions_
 
 
 
