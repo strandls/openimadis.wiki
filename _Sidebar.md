@@ -1,2 +1,4 @@
 [Home](Home)  
-[Contributors](Contributors)
+[Contributors](Contributors)  
+[Build](Build)  
+[Deploy](Deployment)
