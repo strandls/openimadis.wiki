@@ -1,4 +1,4 @@
-[Home](Home)  
+[Open Image Discovery](Home)  
 [Contributors](Contributors)  
 [Build](Build)  
 [Deploy](Deployment)  
