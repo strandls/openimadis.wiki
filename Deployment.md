@@ -1,10 +1,10 @@
-iManage Deployment package can be downloaded from [here](https://github.com/strandls/imaging). This bundle contains the following.
+openImaDis Deployment package can be downloaded from [here](https://github.com/strandls/openimadis). This bundle contains the following.
 
 ## Depoyment Packages:
 
 ### Server Bundle
 1. Server-WebApps
-  1. iManage
+  1. openImaDis
   1. solr
   1. tileviewer
 1. Server-Apps
@@ -31,18 +31,18 @@ Here are the detailed instructions for deployment.
 
 1. Copy the webapps to tomcat 7. Tomcat 7 can be downloaded from here
 1. Update the following properties files
-  1. iManage
+  1. openImaDis
     1. context.xml
   1. solr
     1. WEB-INF/web.xml
     1. specify solr/home
   1. tileviewer
     1. WEB-INF/client.properties 
-      1. clientID - Get using iManage Admin interface
+      1. clientID - Get using openImaDis Admin interface
       1. cacheDir - Provide the directory path
 
 ### Desktop
  1. Unzip the bundle and run acquisition client using the shell-script.
- 1. Follow [these](https://github.com/strandls/imaging/wiki/Upload Service) instructions to start the upload service
- 1. Follow [these](https://github.com/strandls/imaging/wiki/Using APIs) instructions to write an application using the client API
- 1. Follow [these](https://github.com/strandls/imaging/wiki/Publish Application) instructions to publish a local application to the web UI.
+ 1. Follow [these](https://github.com/strandls/openimadis/wiki/Upload Service) instructions to start the upload service
+ 1. Follow [these](https://github.com/strandls/openimadis/wiki/Using APIs) instructions to write an application using the client API
+ 1. Follow [these](https://github.com/strandls/openimadis/wiki/Publish Application) instructions to publish a local application to the web UI.
