@@ -2,46 +2,16 @@
 
 Open Image Discovery (openImaDis) is an enterprise-wide image and analysis management software platform for Bio-Imaging researchers.
 
-This platform is build by Strand Life Sciences, Bangalore in collaboration with Institut Curie, Paris. It has been made open source by Strand, in July 2016, under GNU GPL copyleft v3.0 license.
+This platform consists of following components:
 
-Following people have contributed to this platform:
-
-* Development (Strand):
-  * Nimisha Gupta
-  * Rahul Yadav
-  * Ravikiran P
-  * Nitin Agrawal
-  * Anup Kulkarni
-  * Asif Ahammed Shaik
-  * Tejas S P
-  * Aritra Saha
-  * Navneet Joshi
-  * Arunabha Ghosh
-  * Santhosh Kumar
-  * Devendra Vyavahare
-  
-
-* QA (Strand): 
-  * Prateek Singh
-  * Saurabh Kashyap
-  * Rajat Chauhan
-
-* Specifications (Institut Curie):
-  * Perrine Paul-Gilloteaux
-  * Jean Salamero
-  * Fabrice Cordelieres 
-  * Olivier Leroy
-  * Olivier Renaud
-  * Patricia Le Baccon
-  * Tristan Piolot 
-  * Lucy Sengmanivong
-  * Vincent Fraisier
-
-* IT (Institut Curie):
-  * Francois Prud'homme
-  * Camille Barette
-  * Sebastien Goud
-
+* Web Client
+ - A web based application for image, meta-data and analysis algorithms sharing and management
+* Upload Client
+ - A java application to upload images to the server
+* API
+ - SOAP based APIs to access images from programs
+* Web Admin
+ - A web based interface to manage storage quota, users, permissions etc for images and meta-data.
 
 
 
