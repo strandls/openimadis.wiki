@@ -1,1 +1,0 @@
-How to publish an application on openImadis Web UI !!
