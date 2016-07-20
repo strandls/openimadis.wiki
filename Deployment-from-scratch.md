@@ -1,4 +1,4 @@
-1. Download the bundle from [here](https://drive.google.com/a/strandls.com/file/d/0ByOwT7GPIoZeMm5SVGxOZHZVbDg/view?usp=sharing). <br>
+1. Download the bundle from ? <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo apt-get install mysql-server`
 1. Create Databases. <br>
@@ -20,7 +20,7 @@
         ProxyPassReverse / http://localhost:8080/
      
 1. Enable imanage virtual host
-    `sudo a2ensite imanage.conf`
+    `sudo a2ensite openimadis.conf`
 1. Restart apache server
 1. Export JAVA_HOME in System Environment. <br>
    `export JAVA_HOME=JAVA_HOME_PATH`
@@ -37,6 +37,6 @@
 1. Start tomcat. <br> Run the script startup.sh in tomcat/bin <br>
 1. Start worker.<br>
      Run the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
-1. Server should be up at http://localhost:8080/iManage
+1. Server should be up at http://localhost:8080/openImadis
 1. login using the admin credentials present in context.xml.
   1. create users and projects
