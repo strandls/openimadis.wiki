@@ -1,1 +1,1 @@
-<img src=https://github.com/strandls/openimadis/blob/master/openimadis.png width=300 height=50 />   
+<img src=https://github.com/strandls/openimadis/blob/gh-pages/images/openImadis.png width=300 height=50 />   
