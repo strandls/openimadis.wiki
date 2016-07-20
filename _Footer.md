@@ -1,1 +1,1 @@
-![](https://github.com/strandls/openimadis/blob/master/openimadis.png)
+<img src=https://github.com/strandls/openimadis/blob/master/openimadis.png width=300 height=50 />
