@@ -1,1 +1,1 @@
-How to use the iManage Imaging APIs in user code !!
+How to use the openImadis APIs in user code !!
