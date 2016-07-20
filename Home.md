@@ -14,11 +14,12 @@ Following people have contributed to this platform:
   * Anup Kulkarni
   * Asif Ahammed Shaik
   * Tejas S P
+  * Aritra Saha
+  * Navneet Joshi
   * Arunabha Ghosh
   * Santhosh Kumar
   * Devendra Vyavahare
-  * Aritra Saha
-  * Navneet Joshi
+  
 
 * QA (Strand): 
   * Prateek Singh
