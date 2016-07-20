@@ -1,1 +1,0 @@
-How to set up and use the upload service !!
