@@ -1,1 +1,1 @@
-How to publish and application on iManage Imaging Web UI !!
+How to publish an application on openImadis Web UI !!
