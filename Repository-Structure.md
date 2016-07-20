@@ -30,7 +30,7 @@
 
 ## Webapps - wars
 * tileviewer
-* imanagewebapp
+* openimadiswebapp
 * solr
 
 ## thirdparty plugins - zip
@@ -55,7 +55,7 @@
  * thirdparty plugins
  * compute plugins
 * server-bundle - zip
- * imanagewebapp
+ * openimadiswebapp
  * solr
  * tileviewer
  * cache
@@ -64,7 +64,7 @@
  * configs
   * database-setup
   * solr-config
-  * imanagewebapp-config
+  * openimadiswebapp-config
   * cache-config
   * worker-config
   
