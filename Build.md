@@ -1,6 +1,6 @@
 1. If you do not already have the openimadis repository, clone the repository
    
-   `git clone [https://github.com/strandls/openimadis](https://github.com/strandls/openimadis)`
+   `git clone https://github.com/strandls/openimadis`
 
 1. If you already have cloned the openimadis repository, you might want to pull the updates before building
 
