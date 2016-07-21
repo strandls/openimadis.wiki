@@ -1,8 +1,8 @@
-1. If you do not already have the imanage repository, clone the repository
+1. If you do not already have the openimadis repository, clone the repository
    
    `git clone [url]`
 
-1. If you already have cloned the imanage repository, you might want to pull the updates before building
+1. If you already have cloned the openimadis repository, you might want to pull the updates before building
 
    `git pull`  
 
