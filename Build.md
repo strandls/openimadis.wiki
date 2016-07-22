@@ -1,3 +1,5 @@
+## Instructions to get and build the source code
+
 1. If you do not already have the openimadis repository, clone the repository
    
    `git clone https://github.com/strandls/openimadis`
@@ -14,6 +16,12 @@
 
 1. Make sure jdk7 is installed, and _JAVA_HOME_ is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment](https://docs.gradle.org/current/userguide/build_environment.html).
 
+1. Run shell script **_buildServerBundle.sh_** (present in the root directory) to create server bundle.
+
+1. After successful execution of the script, ServerBundle is created in _REPOSITORY_ROOT/build/distributions_
+
+## If you wish to use another version of bioformats library
+
 1. Download bio-formats jar you wish to use. 
 
 1. The downloaded bio-formats jar needs to be updated with format readers for openImaDis. A helper script to updated the 
@@ -26,11 +34,6 @@ bio-formats jar can be found at _REPOSITORY_ROOT/scripts/loci_tools/**updateLoci
 1. Update the path of _loci_tools.jar_ in dependencies section of _REPOSITORY_ROOT/icore/build.gradle_ with the actual path of the updated _loci_tools.jar_
 
 1. Also, update copyUploadServiceLibs section of _REPOSITORY_ROOT/iclient/build.gradle_ with the actual path of the updated _loci_tools.jar_
-
-1. Run shell script **_buildServerBundle.sh_** (present in the root directory) to create server bundle.
-
-1. After successful execution of the script, ServerBundle is created in _REPOSITORY_ROOT/build/distributions_
-
 
 
 
