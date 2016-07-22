@@ -13,5 +13,7 @@ This platform consists of following components:
 * Web Admin
  - A web based interface to manage storage quota, users, permissions etc for images and meta-data.
 
+openImaDis uses bioformats for parsing the microscopy images.
+
 
 
