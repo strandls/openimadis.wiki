@@ -4,7 +4,7 @@ openImaDis Deployment package can be downloaded from [here](https://github.com/s
 
 ### Server Bundle
 1. Server-WebApps
-  1. openImaDis
+  1. iManage
   1. solr
   1. tileviewer
 1. Server-Apps
@@ -29,9 +29,9 @@ Here are the detailed instructions for deployment.
 
 ### Server
 
-1. Copy the webapps to tomcat 7. Tomcat 7 can be downloaded from here
+1. Copy the webapps to tomcat 7. 
 1. Update the following properties files
-  1. openImaDis
+  1. iManage
     1. context.xml
   1. solr
     1. WEB-INF/web.xml
