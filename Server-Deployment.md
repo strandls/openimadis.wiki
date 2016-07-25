@@ -9,20 +9,7 @@
      `tar -xvzf apache-tomcat-7.0.65.tar.gz`
     or,
      `sudo apt-get install tomcat7`
-1. Install Apache
-    `sudo apt-get install apache2`
-1. Enable apache modules
-    `sudo a2enmod  proxy proxy_ajp proxy_http rewrite deflate headers proxy_balancer proxy_connect proxy_html`
-1. Add new virtual host for imanage by copying 000-default.conf to imanage.conf and add the following lines to it
 
-        ProxyPreserveHost On
-        ProxyRequests Off
-        ProxyPass / http://localhost:8080/
-        ProxyPassReverse / http://localhost:8080/
-     
-1. Enable imanage virtual host
-    `sudo a2ensite imanage.conf`
-1. Restart apache server
 1. Export JAVA_HOME in System Environment. <br>
    `export JAVA_HOME=JAVA_HOME_PATH`
 1. Move iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
@@ -42,28 +29,19 @@
 1. login using the admin credentials present in context.xml.
   1. create users and projects
 
+## Instructions to set Apache Proxy Server.
 
+1. Install Apache
+    `sudo apt-get install apache2`
+1. Enable apache modules
+    `sudo a2enmod  proxy proxy_ajp proxy_http rewrite deflate headers proxy_balancer proxy_connect proxy_html`
+1. Add new virtual host for imanage by copying 000-default.conf to imanage.conf and add the following lines to it
 
-## Deployment Instructions:
-
-Here are the detailed instructions for deployment.
-
-### Server
-
-1. Copy the webapps to tomcat 7. 
-1. Update the following properties files
-  1. iManage
-    1. context.xml
-  1. solr
-    1. WEB-INF/web.xml
-    1. specify solr/home
-  1. tileviewer
-    1. WEB-INF/client.properties 
-      1. clientID - Get using openImaDis Admin interface
-      1. cacheDir - Provide the directory path
-
-### Desktop
- 1. Unzip the bundle and run acquisition client using the shell-script.
- 1. Follow [these](https://github.com/strandls/openimadis/wiki/Upload Service) instructions to start the upload service
- 1. Follow [these](https://github.com/strandls/openimadis/wiki/Using APIs) instructions to write an application using the client API
- 1. Follow [these](https://github.com/strandls/openimadis/wiki/Publish Application) instructions to publish a local application to the web UI.
+        ProxyPreserveHost On
+        ProxyRequests Off
+        ProxyPass / http://localhost:8080/
+        ProxyPassReverse / http://localhost:8080/
+     
+1. Enable imanage virtual host
+    `sudo a2ensite imanage.conf`
+1. Restart apache server
