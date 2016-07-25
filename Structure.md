@@ -46,6 +46,8 @@
 ## publisher - zip
 * publisher
 
+# Deployment Package Structure
+
 ## bundles - zips
 * acquisition-bundle - zip
  * acquisition client
