@@ -18,13 +18,10 @@
 
 1. Sample Configuration
 
- 'export JAVA_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79'
-
- 'export JRE_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79'
-
- 'export PATH=$PATH:/cygdrive/c/openImaDis/gradle-2.14.1/bin' 
-
- 'export CATALINA_HOME=/cygdrive/c/openImaDis/apache-tomcat-7.0.70'
+ `export JAVA_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79
+ export JRE_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79
+ export PATH=$PATH:/cygdrive/c/openImaDis/gradle-2.14.1/bin
+ export CATALINA_HOME=/cygdrive/c/openImaDis/apache-tomcat-7.0.70`
 
 1. Run shell script **_buildServerBundle.sh_** (present in the root directory) to create server bundle.
 
