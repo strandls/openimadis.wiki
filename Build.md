@@ -1,3 +1,5 @@
+# Quick-Start: 
+
 ## Instructions to get and build the source code
 
 1. Clone the repository
@@ -10,13 +12,9 @@
 
 1. Download and install [Tomcat7](https://tomcat.apache.org/download-70.cgi)
 
-1. Make sure _CATALINA_HOME_ is set correctly in your Environment. Set it to Tomcat7 bin directory. 
-
 1. Download and install [Gradle](https://docs.gradle.org/current/userguide/installation.html) on the system where you need to build.
 
-1. Ensure jdk7 is installed, and _JAVA_HOME_ is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment (https://docs.gradle.org/current/userguide/build_environment.html).
-
-1. Sample Configuration
+1. Ensure jdk7 is installed, and _JAVA_HOME_ is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment (https://docs.gradle.org/current/userguide/build_environment.html). Make sure _CATALINA_HOME_ is set correctly in your Environment. Set it to Tomcat7 bin directory. A sample configuration: 
 
  `export JAVA_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79`
 
@@ -32,7 +30,8 @@
 
 1. Follow instructions [here](https://github.com/strandls/openimadis/wiki/Deployment) to deploy the server.
 
-## If you wish to use another version of bioformats library
+
+## Default build uses 5.1.5 version of bioformats. If you wish to use another version of bioformats library
 
 1. Download bio-formats jar you wish to use. 
 
