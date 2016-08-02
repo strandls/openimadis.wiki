@@ -2,6 +2,6 @@
 [Contributors](Contributors)  
 [Build](Build)  
 [Contact](Contact)  
-[Deploy](Deployment---Simple-(Tomcat))
-[Bundle](Deployment Bundle)
+[Deploy](Deployment---Simple-(Tomcat))  
+[Bundles](Deployment-Bundles)  
 [Repository](Structure)
