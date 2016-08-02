@@ -16,6 +16,12 @@
 
 1. Ensure jdk7 is installed, and _JAVA_HOME_ is set correctly. If there are multiple java on the system the jdk to be used for building can be specified in [Gradle Build Environment (https://docs.gradle.org/current/userguide/build_environment.html).
 
+1. Sample Configuration
+ 'export JAVA_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79'
+ 'export JRE_HOME=/cygdrive/c/Program\ Files/Java/jdk1.7.0_79'
+ 'export PATH=$PATH:/cygdrive/c/openImaDis/gradle-2.14.1/bin' 
+ 'export CATALINA_HOME=/cygdrive/c/openImaDis/apache-tomcat-7.0.70'
+
 1. Run shell script **_buildServerBundle.sh_** (present in the root directory) to create server bundle.
 
 1. After successful execution of the script, ServerBundle is created in _REPOSITORY_ROOT/build/distributions_
