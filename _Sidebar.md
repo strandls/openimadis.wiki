@@ -2,5 +2,5 @@
 [Contributors](Contributors)  
 [Build](Build)  
 [Contact](Contact)  
-[Deploy](Deployment)  
+[Deploy](Deployment---Simple-(Tomcat))  
 [Repository](Repository)
