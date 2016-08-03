@@ -19,11 +19,11 @@
    1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
   1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
   1. Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
-  1. Starts cache.<br>
+1. Start cache.<br>
    Runs the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
-  1. Starts tomcat. <br> Runs the script startup.sh in tomcat/bin <br>
-  1. Starts worker.<br>
-     Runs the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
+1. Start tomcat. <br> Run the script startup.sh in tomcat/bin <br>
+1. Start worker.<br>
+     Run the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
 1. Once the deployment is scuccessful, server should be up at http://localhost:8080/iManage/standard/login.html
 1. login as "administrator" using the password present in context.xml.
 1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
