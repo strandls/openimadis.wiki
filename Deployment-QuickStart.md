@@ -10,19 +10,19 @@
      `sudo apt-get install tomcat7`
 1. Export JAVA_HOME in System Environment. <br>
    `export JAVA_HOME=JAVA_HOME_PATH`
-1. update server.properties with the directory paths and run deploy.sh present in ServerBundle. This script will do the following.
-  1. Move iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
-   1. Update Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
-   1. Create following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
-  1. Move solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
-   1. Create a directory to store solr_data. 
-   1. Update solr/home path in solr/WEB-INF/web.xml with the created directory
-  1. Extract cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
-  1. Extract worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
-1. Start cache.<br>
-   Run the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
-1. Start tomcat. <br> Run the script startup.sh in tomcat/bin <br>
-1. Start worker.<br>
-     Run the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
-1. Server should be up at http://localhost:8080/iManage
+1. update server.properties with the directory paths on the server machine. Run deploy.sh present in ServerBundle. This script will do the following.
+  1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
+   1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
+   1. Creates following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
+  1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
+   1. Creates a directory to store solr_data. 
+   1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
+  1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
+  1. Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
+  1. Starts cache.<br>
+   Runs the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
+  1. Starts tomcat. <br> Runs the script startup.sh in tomcat/bin <br>
+  1. Starts worker.<br>
+     Runs the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
+1. Once the deployment is scuccessful, server should be up at http://localhost:8080/iManage
 1. login using the admin credentials present in context.xml.
