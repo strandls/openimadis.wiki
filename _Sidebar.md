@@ -10,5 +10,6 @@
  * [Deploy - Background Uploader](Upload-Service)
  * [Usage - API](API)
 * [User Documentation](Help)
+ * [Getting Started](Getting-Started)
  
 
