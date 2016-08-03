@@ -26,3 +26,4 @@
      Runs the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
 1. Once the deployment is scuccessful, server should be up at http://localhost:8080/iManage/standard/login.html
 1. login as "administrator" using the password present in context.xml.
+1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
