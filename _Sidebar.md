@@ -4,7 +4,7 @@
 * [Code](Repository Structure)
  * [Build](Build)  
  * [Bundles](Deployment-Bundles)  
- * [Deploy Server-Quick](Deployment---Simple-(Tomcat))  
+ * [Deploy Server-Quick](Deployment-QuickStart)  
  * [Deploy Server-Production](Deployment---Production(Linux))
  * [Deploy Server-Compute Application](Publish-Application)
  * [Deploy - Background Uploader](Upload-Service)
