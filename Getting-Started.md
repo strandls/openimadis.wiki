@@ -10,3 +10,13 @@ To start using the newly installed openImaDis server, you need to create users a
 
 ## Create Users
 
+## Create Team
+
+## Create Project
+
+## Set Quota for the project
+
+## Set Members to the project
+
+## Upload Images
+
