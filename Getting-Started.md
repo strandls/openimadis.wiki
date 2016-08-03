@@ -1,4 +1,12 @@
-To start using the newly installed openImaDis server, you need to create users and projects.
-# Create Users
 
-User "administrator" is created during the installation with password specified in "context.xml" Using these login credentials, one can login to the openImaDis Web UI (e.g. http://localhost:8080/iManage/standard/) and launch the Administrator interface using the button on top right side as shown in the following image.
+
+To start using the newly installed openImaDis server, you need to create users and projects. User "administrator" is created by default during the installation with password specified in "context.xml".
+
+## Launch Administrator Interface
+
+1. Login to openImaDis Web UI (e.g. http://localhost:8080/iManage/standard/) using the administrator login credentials.
+1. Launch "Administrator" interface using the button on top right side as shown in the following image.
+1. "Administrator" interface comes up with the tabs shown in this image.
+
+## Create Users
+
