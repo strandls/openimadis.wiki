@@ -1,4 +1,4 @@
-1. Download the bundle from [here]() -- coming soon. <br>
+1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo apt-get install mysql-server`
 1. Create Databases. <br>
