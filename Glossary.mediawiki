@@ -1,8 +1,8 @@
 = Technical Documentation =
 == Glossary ==
 === User ===
- * A user needs to be added to iManage by the "Facility Administrator" using the Admin Client
- * User can be either an "internal" user that exists in iManage system only or an "external" user that exists in LDAP. If the user is created as an LDAP user, authentication will be performed using his LDAP credentials
+ * A user needs to be added to openImaDis by the "Facility Administrator" using the Admin Client
+ * User can be either an "internal" user that exists in openImaDis system only or an "external" user that exists in LDAP. If the user is created as an LDAP user, authentication will be performed using his LDAP credentials
 
 === User Roles ===
  * TEAM_MEMBER
@@ -32,16 +32,16 @@
    * MANAGER : all permissions including DELETE.
 
 === Web Client ===
- * This is the browser based interface to access records available on the iManage server.
+ * This is the browser based interface to access records available on the openImaDis server.
 
 === Acquisition Client ===
- * This is a java based desktop application to browse records locally and upload them to the iManage server.
+ * This is a java based desktop application to browse records locally and upload them to the openImaDis server.
 
 === Admin Client ===
  * This is a browser based web interface to manage users, projects and the system
 
 === API ===
- * These are SOAP based web services and associated java wrapper classes to programmatically access information from iManage server.
+ * These are SOAP based web services and associated java wrapper classes to programmatically access information from openImaDis server.
 
 === Record Import ===
  * Records can be imported in Acquisition Client using "Import File" or "Import Using Filename". Image files are not physically moved but are processed to create records. More properties can be added to these records and they can be uploaded to the server. Once, a record is uploaded to the server, it cannot be modified.
@@ -69,7 +69,7 @@ Images in multiple files with meta-data in file names can be combined to create 
  * Record(s) can be downloaded in original format or "Ome tiff" format by users with "EXPORT" roles in the project.
 
 === Public Project ===
- * Public project is a project where all the users of iManage system have "READ" permission.
+ * Public project is a project where all the users of openImaDis system have "READ" permission.
 
 === Project Archival ===
  * A project can be "archived" by an administrator. All source files for the records in the project are copied and zipped in a location specified by the administrator. Record meta data and user added meta data remains in the system and can be accessed. Pixel data becomes in accessible. 
