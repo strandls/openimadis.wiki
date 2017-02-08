@@ -11,7 +11,7 @@
  * [Usage - API](API)
 * [User Documentation](Help)
  * [Getting Started](Getting-Started)
- * [Installing and Testing: Hands-On Tutorial]
+ * [Installing and Testing: Hands-On Tutorial](tutorial)
 
  
 
