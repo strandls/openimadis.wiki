@@ -1,7 +1,7 @@
 * [Home](Home)  
  * [Contributors](Contributors) 
  * [Contact](Contact) 
-* [Code](Repository Structure)
+* [Code](Structure)
  * [Build](Build)  
  * [Bundles](Deployment-Bundles)  
  * [Deploy Server-Quick](Deployment-QuickStart)  
