@@ -6,7 +6,7 @@
  * [Bundles](Deployment-Bundles)  
  * [Deploy Server-Quick](Deployment-QuickStart)  
  * [Deploy Server-Production](Deployment---Production(Linux))
- * [Deploy Server-Compute Application](Publish-Application)
+ * [Deploy Server-Compute Application](Analysis(Publisher))
  * [Deploy - Background Uploader](Upload-Service)
  * [Usage - API](API)
 * [User Documentation](Help)
