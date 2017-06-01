@@ -52,6 +52,7 @@
    1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
    1.  Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 1. Upgrade java to 1.8
+1. update "lib\*" to "lib/*" in both run_cache.sh and run_worker.sh
 1. Start cache.<br> `dos2unix icache_proprties.txt` <br> `dos2unix run_cache.sh` <br>
    Run the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
 1. Start tomcat. <br> sudo service tomcat7 start <br>
