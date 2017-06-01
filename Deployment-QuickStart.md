@@ -36,6 +36,7 @@
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo yum install mysql-server`
   `sudo service mysqld start`
+1. Upgrade java to 1.8 <br> `sudo yum install java-1.8.0` <br> `sudo yum remove java-1.7.0-openjdk`
 1. Create Databases. <br>
    `mysql -u root -p < $server_bundle/ServerApps/db/mysql_database_schema.sql`
 1. Install Tomcat. <br>
@@ -53,7 +54,6 @@
       1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
    1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
    1.  Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
-1. Upgrade java to 1.8
 1. update "lib\*" to "lib/*" in both run_cache.sh and run_worker.sh
 1. Start cache.<br> `dos2unix icache_proprties.txt` <br> `dos2unix run_cache.sh` <br>
    Run the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
