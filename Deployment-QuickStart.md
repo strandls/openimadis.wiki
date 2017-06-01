@@ -1,3 +1,4 @@
+# Quick Deployment
 1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo apt-get install mysql-server`
@@ -27,3 +28,35 @@
 1. Once the deployment is scuccessful, server should be up at http://localhost:8080/iManage/standard/login.html
 1. login as "administrator" using the password present in context.xml.
 1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
+
+# Quick Deployment on AWS (1-June-17)
+
+1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
+1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
+  ` sudo yum install mysql-server`
+1. Create Databases. <br>
+   `mysql -u root -p < $server_bundle/ServerApps/db/mysql_database_schema.sql`
+1. Install Tomcat. <br>
+     `sudo yum install tomcat7`
+1. dos2unix $server_bundle/server.properties
+1. dos2unix $server_bundle/deploy.sh
+ update server.properties with the directory paths on the server machine. 
+1. update server.properties with the directory paths on the server machine.
+1. Run deploy.sh. This script will do the following.
+  1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
+     1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
+     1. Creates following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
+  1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
+     1. Creates a directory to store solr_data. 
+     1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
+  1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
+  1.  Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
+1. Start cache.<br>
+   Runs the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
+1. Start tomcat. <br> sudo service tomcat7 start <br>
+1. Start worker.<br>
+     Run the script ` run-worker.sh` in worker-deploy. <br> `nohup ./run_worker.sh&`
+1. Once the deployment is scuccessful, server should be up at http://localhost:8080/iManage/standard/login.html
+1. login as "administrator" using the password present in context.xml.
+1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
+  
