@@ -34,6 +34,7 @@
 1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo yum install mysql-server`
+  `sudo service mysqld start`
 1. Create Databases. <br>
    `mysql -u root -p < $server_bundle/ServerApps/db/mysql_database_schema.sql`
 1. Install Tomcat. <br>
