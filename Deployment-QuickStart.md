@@ -12,14 +12,14 @@
 1. Export JAVA_HOME in System Environment. <br>
    `export JAVA_HOME=JAVA_HOME_PATH`
 1. update server.properties with the directory paths on the server machine. Run deploy.sh present in ServerBundle. This script will do the following.
-  1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
+   1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
    1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
    1. Creates following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
-  1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
+   1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
    1. Creates a directory to store solr_data. 
    1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
-  1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
-  1. Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
+   1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
+   1. Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 1. Start cache.<br>
    Runs the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
 1. Start tomcat. <br> Run the script startup.sh in tomcat/bin <br>
@@ -43,14 +43,14 @@
  update server.properties with the directory paths on the server machine. 
 1. update server.properties with the directory paths on the server machine.
 1. Run deploy.sh. This script will do the following.
-  1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
-     1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
-     1. Creates following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
-  1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
-     1. Creates a directory to store solr_data. 
-     1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
-  1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
-  1.  Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
+   1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
+      1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
+      1. Creates following directories on the server machine and update the corresponding locations in context.xml. <br> `log_storage, storage_root, movie_storage, image_cache_storage, task_log_storage, backup_storage, export_storage, zoom_storage`
+   1. Moves solr webapp in the $server_bundle/WebApps/ to tomcat/webapps. 
+      1. Creates a directory to store solr_data. 
+      1. Updates solr/home path in solr/WEB-INF/web.xml with the created directory
+   1. Extracts cache-deploy in $server_bundle/ServiceApps. Update icache.properties for Logging.
+   1.  Extracts worker-deploy in $server_bundle/ServiceApps. Update iworker.properties for Logging, Cache, Service, Solr, Database properties.
 1. Start cache.<br>
    Runs the script `run-cache.sh` in cache-deploy <br> `nohup ./run_cache.sh&`
 1. Start tomcat. <br> sudo service tomcat7 start <br>
