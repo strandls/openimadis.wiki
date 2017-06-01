@@ -29,22 +29,26 @@
 1. login as "administrator" using the password present in context.xml.
 1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
 
-# Quick Deployment on AWS (1-June-17)
+# Deployment Steps on AWS ECE tried on 1-June-17)
 
 1. Launched an Amazon Linux t2.micro free tier instance
-1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
+1. Downloaded the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo yum install mysql-server`
   `sudo service mysqld start`
 1. Upgrade java to 1.8 <br> `sudo yum install java-1.8.0` <br> `sudo yum remove java-1.7.0-openjdk`
 1. Create Databases. <br>
    `mysql -u root -p < $server_bundle/ServerApps/db/mysql_database_schema.sql`
-1. Install Tomcat. <br>
+1. Install Tomcat <br>
      `sudo yum install tomcat7`
+1. install dos2unix <br>
+ `sudo yum install dos2unix`
 1. dos2unix $server_bundle/server.properties
 1. dos2unix $server_bundle/deploy.sh
- update server.properties with the directory paths on the server machine. 
 1. update server.properties with the directory paths on the server machine.
+   1. Create a "storage" folder and point all storage paths to this folder
+   1. tomcat path needs to be set to /var/lib/tomcat7/webapps
+   1. Add write permissions to the webapps folder.
 1. Run deploy.sh. This script will do the following.
    1. Moves iManage webapp in the $server_bundle/WebApps to tomcat/webapps. 
       1. Updates Database related properties in context.xml. <br> ` verify database url, database driver, database username and password`
