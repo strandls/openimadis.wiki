@@ -31,6 +31,7 @@
 
 # Quick Deployment on AWS (1-June-17)
 
+1. Launched an Amazon Linux t2.micro free tier instance
 1. Download the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo yum install mysql-server`
