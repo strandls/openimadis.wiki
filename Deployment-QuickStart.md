@@ -32,7 +32,8 @@
 # Deployment Steps on AWS ECE tried on 1-June-17)
 
 1. Launched an Amazon Linux t2.micro free tier instance
-1. Downloaded the bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
+1. Gave permission to connect on port 8080 to the security group 
+1. Downloaded OpenImadis bundle from [here](https://drive.google.com/file/d/0BzfMMaJugSVTbVVpQThVa0t4Y1k/view?usp=sharing). <br>
 1. Install  [MySql](http://dev.mysql.com/downloads/). <br>
   ` sudo yum install mysql-server`
   `sudo service mysqld start`
