@@ -74,3 +74,5 @@
 Fixed by running a downloaded tomcat from: <br> `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.78/bin/apache-tomcat-7.0.78.tar.gz` <br> Need to come back to configure this.
 1. Created user, team, project using the administrator interface
 1. Logged on as a user with upload privileges. Downloaded the acquisition client from download link.
+1. Run the acquisition client  `./run-acq.sh` and upload images
+1. Images thumbnail loads but images did not load in Image view.
