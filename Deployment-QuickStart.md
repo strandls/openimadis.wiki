@@ -69,4 +69,6 @@
 1. login as "administrator" using the password present in context.xml.
 1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
 1. ` java.lang.ClassNotFoundException: org.apache.tomcat.dbcp.dbcp.BasicDataSourceFactory ` <br> Exception in catalina.out resulted in login failure. copied `tomcat-dbcp.jar to /usr/shar/tomcat7/lib` and restarted tomcat to fix this.
-1. solr failed to load with <br> `SEVERE: java.lang.RuntimeException: Can't find resource 'solrconfig.xml' in classpath or ..`
+**1.STILL  OPEN: solr failed to load with <br> `SEVERE: java.lang.RuntimeException: Can't find resource 'solrconfig.xml' in classpath or ..`** <br> somehow solr is not able to read solr.xml and hence cannot finf solrconfig.xml. could not figure out why though even after spending a day 👎 .. will come back to this.
+1. Created user, team, project using the administrator interface
+1. Logged on as a user with upload privileges. Downloaded the acquisition client from download link.
