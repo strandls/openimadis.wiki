@@ -70,5 +70,7 @@
 1. Use the "Administrator" interface to create users and projects as described [here](Getting Started)
 1. ` java.lang.ClassNotFoundException: org.apache.tomcat.dbcp.dbcp.BasicDataSourceFactory ` <br> Exception in catalina.out resulted in login failure. copied `tomcat-dbcp.jar to /usr/shar/tomcat7/lib` and restarted tomcat to fix this.
 **1.STILL  OPEN: solr failed to load with <br> `SEVERE: java.lang.RuntimeException: Can't find resource 'solrconfig.xml' in classpath or ..`** <br> somehow solr is not able to read solr.xml and hence cannot finf solrconfig.xml. could not figure out why though even after spending a day 👎 .. will come back to this.
+**ALL THESE ERRORS WERE DUE TO root RUNNING TOMCAT AND NOT BEING ABLE TO READ USER HOME DIRECTORIES**
+Fixed by running a downloaded tomcat from: <br> `wget http://www.us.apache.org/dist/tomcat/tomcat-7/v7.0.78/bin/apache-tomcat-7.0.78.tar.gz` <br> Need to come back to configure this.
 1. Created user, team, project using the administrator interface
 1. Logged on as a user with upload privileges. Downloaded the acquisition client from download link.
