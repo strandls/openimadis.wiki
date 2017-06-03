@@ -14,10 +14,10 @@
    1. lib/
    1. apps/
       1.  publisher.properties file contains the publisher name and publisher code.
-{{{
-publisher.name=Publisher 1
-publisher.code=PUBLISHER_KZqs7QGcm92iUAyXAorZePkM55uCNd
-}}}
+
+`publisher.name=Publisher 1` <br>
+`publisher.code=PUBLISHER_KZqs7QGcm92iUAyXAorZePkM55uCNd`
+
 
       1.  icompute.properties will contain different properties used by publisher.
 
