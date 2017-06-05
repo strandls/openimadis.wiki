@@ -75,4 +75,4 @@ Fixed by running a downloaded tomcat from: <br> `wget http://www.us.apache.org/d
 1. Created user, team, project using the administrator interface
 1. Logged on as a user with upload privileges. Downloaded the acquisition client from download link.
 1. Run the acquisition client  `./run-acq.sh` and upload images
-1. Images thumbnail loads but images did not load in Image view.
+1. Images thumbnail loads but images did not load in Image view. This was a problem due to single CPU on the AWS instance. Upgraded to an instance with 2 Cores to solve this problem.
