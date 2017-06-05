@@ -28,7 +28,7 @@
 
 1. After successful execution of the script, ServerBundle is created in _REPOSITORY_ROOT/build/distributions_
 
-1. Follow instructions [here](https://github.com/strandls/openimadis/wiki/Deployment) to deploy the server.
+1. Follow instructions [here](https://github.com/strandls/openimadis/wiki/Deployment-QuickStart) to deploy the server.
 
 
 ## Default build uses 5.1.5 version of bioformats. If you wish to use another version of bioformats library
